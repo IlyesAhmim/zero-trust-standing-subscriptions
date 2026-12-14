@@ -1,8 +1,6 @@
 # Zero Trust for Standing Subscriptions
 
-Research code accompanying **Zero Trust for Standing Subscriptions: Bounding
-Post-Revocation Exposure in Publish/Subscribe Digital Twins** (reference manuscript:
-`IEEE_TNSM-4.pdf`, IEEE Transactions on Network and Service Management).
+Research code accompanying **Zero Trust for Standing Subscriptions**.
 
 This repository packages the existing local `zeroTrustDT` v2.1 artifact. It
 implements request-time authorization, a provider-side notification gate,
