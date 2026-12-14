@@ -1,0 +1,63 @@
+# Context Manager stack for the zeroTrustDT experiments.
+#
+# Deliberately minimal: the experiments measure the security plane, not the
+# broker, so only the components the plane sits in front of are deployed.
+# Resource limits match the published baseline evaluation so that the secured
+# and unsecured arms remain comparable with it.
+#
+# The security plane itself (IdP, PEP, Data Usage Manager) runs as Python
+# processes on the host, not as containers, so that per-stage timings are taken
+# with a single monotonic clock and carry no container-boundary noise.
+
+name: zerotrustdt
+
+services:
+  orion-ld:
+    image: fiware/orion-ld:latest
+    container_name: ztdt-orion-ld
+    hostname: orion-ld
+    ports:
+      - "1026:1026"
+    # -subCacheIval governs how often Orion-LD refreshes its in-memory
+    # subscription cache from the database. It is pinned rather than left at
+    # the default so that the revocation latency E7 measures does not depend on
+    # an implicit broker setting. Override with ZTDT_SUB_CACHE_IVAL to check
+    # whether a result is sensitive to it.
+    command: >
+      -dbhost mongo-orion -logLevel WARN -experimental
+      -subCacheIval ${ZTDT_SUB_CACHE_IVAL:-1}
+    # Notifications are pushed outward to the data consumer, which runs on the
+    # host. This gives the container a name for the host gateway.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      mongo-orion:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 4g
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:1026/version || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  mongo-orion:
+    image: mongo:4.4
+    container_name: ztdt-mongo-orion
+    hostname: mongo-orion
+    command: --nojournal
+    volumes:
+      - mongo-orion-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongo", "--quiet", "--eval", "db.runCommand('ping').ok"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+volumes:
+  mongo-orion-data:

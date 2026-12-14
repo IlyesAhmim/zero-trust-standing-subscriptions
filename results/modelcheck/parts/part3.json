@@ -1,0 +1,504 @@
+{
+ "profiles": {
+  "failures": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 2,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 1,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "gate crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 1
+  },
+  "insider + owner": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 0,
+   "owner_delete": 1,
+   "gate_crash": 0
+  },
+  "all": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 1,
+   "owner_delete": 1,
+   "gate_crash": 1
+  }
+ },
+ "asset": "x",
+ "results": {
+  "gate only [failures]": {
+   "states": 78939,
+   "edges": 381939,
+   "seconds": 22.05,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "gate only",
+   "profile": "failures",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 2,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {}
+  },
+  "gate only [crash]": {
+   "states": 66999,
+   "edges": 306368,
+   "seconds": 17.79,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "gate only",
+   "profile": "crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 1,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {}
+  },
+  "gate only [gate crash]": {
+   "states": 72067,
+   "edges": 353850,
+   "seconds": 20.29,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "gate only",
+   "profile": "gate crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 1
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {}
+  },
+  "gate only [insider + owner]": {
+   "states": 196639,
+   "edges": 1052290,
+   "seconds": 59.46,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "gate only",
+   "profile": "insider + owner",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 0,
+    "owner_delete": 1,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {}
+  },
+  "gate only, gate updates can be lost (v2.0 executor) [failures]": {
+   "states": 117616,
+   "edges": 596490,
+   "seconds": 33.44,
+   "safety_violations": {
+    "P2": {
+     "message": "P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P2G": {
+     "message": "P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P6": {
+     "message": "P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate update allow urn:ngsi-ld:Subscription:s1 v1 lost"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 3976,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+    "usage violation of a",
+    "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+   ],
+   "configuration": "gate only, gate updates can be lost (v2.0 executor)",
+   "profile": "failures",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 2,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "gate_loss": true
+   }
+  },
+  "gate only, gate updates can be lost (v2.0 executor) [crash]": {
+   "states": 80294,
+   "edges": 379799,
+   "seconds": 21.35,
+   "safety_violations": {
+    "P2": {
+     "message": "P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P2G": {
+     "message": "P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P6": {
+     "message": "P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate update allow urn:ngsi-ld:Subscription:s1 v1 lost"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 1712,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+    "usage violation of a",
+    "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+   ],
+   "configuration": "gate only, gate updates can be lost (v2.0 executor)",
+   "profile": "crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 1,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "gate_loss": true
+   }
+  },
+  "gate only, gate updates can be lost (v2.0 executor) [gate crash]": {
+   "states": 83934,
+   "edges": 426397,
+   "seconds": 23.78,
+   "safety_violations": {
+    "P2": {
+     "message": "P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P2G": {
+     "message": "P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P6": {
+     "message": "P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate update allow urn:ngsi-ld:Subscription:s1 v1 lost"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 1416,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+    "usage violation of a",
+    "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+   ],
+   "configuration": "gate only, gate updates can be lost (v2.0 executor)",
+   "profile": "gate crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 1
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "gate_loss": true
+   }
+  },
+  "gate only, gate updates can be lost (v2.0 executor) [insider + owner]": {
+   "states": 232609,
+   "edges": 1268921,
+   "seconds": 70.36,
+   "safety_violations": {
+    "P2": {
+     "message": "P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P2G": {
+     "message": "P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "gate allow urn:ngsi-ld:Subscription:s1 v1",
+      "usage violation of a",
+      "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+     ]
+    },
+    "P6": {
+     "message": "P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "gate update allow urn:ngsi-ld:Subscription:s1 v1 lost"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 3648,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+    "usage violation of a",
+    "gate update block urn:ngsi-ld:Subscription:s1 v2 lost"
+   ],
+   "configuration": "gate only, gate updates can be lost (v2.0 executor)",
+   "profile": "insider + owner",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 0,
+    "owner_delete": 1,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "gate_loss": true
+   }
+  }
+ }
+}

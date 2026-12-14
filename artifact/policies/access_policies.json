@@ -1,0 +1,79 @@
+{
+  "description": "Access-control policy set for the eRoad Digital Twin. Combined with deny-overrides: every matching prohibition is evaluated before any permission, and an implicit final deny closes the set, so an unmatched request is refused.",
+  "policies": [
+    {
+      "id": "P1-gateway-ingest",
+      "comment": "North-bound path: a registered gateway may create and update context entities, and nothing else.",
+      "roles": [
+        "gateway"
+      ],
+      "methods": [
+        "POST",
+        "PATCH"
+      ],
+      "resources": [
+        "/ngsi-ld/v1/entities*",
+        "/ngsi-ld/v1/entityOperations/*"
+      ],
+      "effect": "permit"
+    },
+    {
+      "id": "P2-consumer-read",
+      "comment": "South-bound path: a data consumer may read context (never write it; version 2.1, after review: consumers could POST entities and so raise the notification volume of other consumers).",
+      "roles": [
+        "consumer"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "resources": [
+        "/ngsi-ld/v1/entities*"
+      ],
+      "effect": "permit"
+    },
+    {
+      "id": "P2b-consumer-subscriptions",
+      "comment": "A data consumer manages its own subscriptions (create, read, delete; never PATCH).",
+      "roles": [
+        "consumer"
+      ],
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE"
+      ],
+      "resources": [
+        "/ngsi-ld/v1/subscriptions*"
+      ],
+      "effect": "permit"
+    },
+    {
+      "id": "P3-reader-read-only",
+      "comment": "A reader may query context but may not open a notification stream.",
+      "roles": [
+        "reader"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "resources": [
+        "/ngsi-ld/v1/entities*"
+      ],
+      "effect": "permit"
+    },
+    {
+      "id": "P4-actuation-denied",
+      "comment": "T5: actuation is refused to every role at this point. Reaching an actuator requires a dedicated policy that this deployment does not grant.",
+      "roles": [
+        "*"
+      ],
+      "methods": [
+        "*"
+      ],
+      "resources": [
+        "*/actuation*"
+      ],
+      "effect": "deny"
+    }
+  ]
+}

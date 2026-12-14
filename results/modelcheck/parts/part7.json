@@ -1,0 +1,163 @@
+{
+ "profiles": {
+  "failures": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 2,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 1,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "gate crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 1
+  },
+  "insider + owner": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 0,
+   "owner_delete": 1,
+   "gate_crash": 0
+  },
+  "all": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 1,
+   "owner_delete": 1,
+   "gate_crash": 1
+  }
+ },
+ "asset": "x",
+ "results": {
+  "full, two subjects [failures]": {
+   "states": 584063,
+   "edges": 3351444,
+   "seconds": 207.35,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, two subjects",
+   "profile": "failures",
+   "subjects": [
+    "a",
+    "b"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 2,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "small": true
+   }
+  },
+  "full, two subjects [crash]": {
+   "states": 495352,
+   "edges": 2718471,
+   "seconds": 168.41,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, two subjects",
+   "profile": "crash",
+   "subjects": [
+    "a",
+    "b"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 1,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "small": true
+   }
+  },
+  "full, two subjects [insider + owner]": {
+   "states": 1207941,
+   "edges": 7280396,
+   "seconds": 447.82,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, two subjects",
+   "profile": "insider + owner",
+   "subjects": [
+    "a",
+    "b"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 0,
+    "owner_delete": 1,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "small": true
+   }
+  }
+ }
+}

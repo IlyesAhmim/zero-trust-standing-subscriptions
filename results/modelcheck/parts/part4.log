@@ -1,0 +1,24 @@
+legacy (version 1 behaviour) [failures]                                     states=      760 safety=VIOLATED L1=VIOLATED (0.1s)
+    P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a
+    P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> provider withdraws a's grant
+    L1: 398 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> provider withdraws a's grant
+legacy (version 1 behaviour) [crash]                                        states=     1197 safety=VIOLATED L1=VIOLATED (0.17s)
+    P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a
+    P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> provider withdraws a's grant
+    L1: 587 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> provider withdraws a's grant
+legacy (version 1 behaviour) [gate crash]                                   states=      492 safety=VIOLATED L1=VIOLATED (0.06s)
+    P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a
+    P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> provider withdraws a's grant
+    L1: 232 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> provider withdraws a's grant
+legacy (version 1 behaviour) [insider + owner]                              states=     4488 safety=VIOLATED L1=VIOLATED (0.8s)
+    P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a
+    P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> provider withdraws a's grant
+    L1: 1748 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> provider withdraws a's grant

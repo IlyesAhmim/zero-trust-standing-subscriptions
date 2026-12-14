@@ -1,0 +1,163 @@
+{
+ "profiles": {
+  "failures": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 2,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 1,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "gate crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 1
+  },
+  "insider + owner": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 0,
+   "owner_delete": 1,
+   "gate_crash": 0
+  },
+  "all": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 1,
+   "owner_delete": 1,
+   "gate_crash": 1
+  }
+ },
+ "asset": "x",
+ "results": {
+  "full, reconciliation read then applied later [failures]": {
+   "states": 3771428,
+   "edges": 27379351,
+   "seconds": 1367.3,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, reconciliation read then applied later",
+   "profile": "failures",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 2,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "two_step": true,
+    "small": true
+   }
+  },
+  "full, reconciliation read then applied later [crash]": {
+   "states": 3157622,
+   "edges": 22703493,
+   "seconds": 1114.36,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, reconciliation read then applied later",
+   "profile": "crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 1,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "two_step": true,
+    "small": true
+   }
+  },
+  "full, reconciliation read then applied later [insider + owner]": {
+   "states": 10809203,
+   "edges": 78415822,
+   "seconds": 4337.01,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "full, reconciliation read then applied later",
+   "profile": "insider + owner",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 0,
+    "owner_delete": 1,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "confirmed",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {
+    "two_step": true,
+    "small": true
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+gate only [failures]                                                        states=    78939 safety=OK L1=OK (22.05s)
+gate only [crash]                                                           states=    66999 safety=OK L1=OK (17.79s)
+gate only [gate crash]                                                      states=    72067 safety=OK L1=OK (20.29s)
+gate only [insider + owner]                                                 states=   196639 safety=OK L1=OK (59.46s)
+gate only, gate updates can be lost (v2.0 executor) [failures]              states=   117616 safety=VIOLATED L1=VIOLATED (33.44s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+    L1: 3976 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+gate only, gate updates can be lost (v2.0 executor) [crash]                 states=    80294 safety=VIOLATED L1=VIOLATED (21.35s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+    L1: 1712 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+gate only, gate updates can be lost (v2.0 executor) [gate crash]            states=    83934 safety=VIOLATED L1=VIOLATED (23.78s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+    L1: 1416 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+gate only, gate updates can be lost (v2.0 executor) [insider + owner]       states=   232609 safety=VIOLATED L1=VIOLATED (70.36s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P5 urn:ngsi-ld:Subscription:s1 (GATED) deliverable, unauthorised, nothing pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+    L1: 3648 states cannot recover; e.g. a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> broker creates urn:ngsi-ld:Subscription:s1 -> ctl learns created(urn:ngsi-ld:Subscription:s1,True) -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost

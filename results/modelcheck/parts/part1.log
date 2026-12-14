@@ -1,0 +1,4 @@
+full (gate + confirmed, subject x asset) [failures]                         states=   452731 safety=OK L1=OK (153.77s)
+full (gate + confirmed, subject x asset) [crash]                            states=   373979 safety=OK L1=OK (122.49s)
+full (gate + confirmed, subject x asset) [gate crash]                       states=   436459 safety=OK L1=OK (150.2s)
+full (gate + confirmed, subject x asset) [insider + owner]                  states=   738159 safety=OK L1=OK (258.39s)

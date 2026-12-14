@@ -1,0 +1,4 @@
+broker only (confirmed, no gate) [failures]                                 states=     4637 safety=OK L1=OK (0.79s)
+broker only (confirmed, no gate) [crash]                                    states=     3290 safety=OK L1=OK (0.55s)
+broker only (confirmed, no gate) [gate crash]                               states=     1383 safety=OK L1=OK (0.21s)
+broker only (confirmed, no gate) [insider + owner]                          states=    13365 safety=OK L1=OK (2.62s)

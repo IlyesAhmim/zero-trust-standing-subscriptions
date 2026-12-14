@@ -1,0 +1,86 @@
+{
+ "profiles": {
+  "failures": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 2,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 1,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "gate crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 1
+  },
+  "insider + owner": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 0,
+   "owner_delete": 1,
+   "gate_crash": 0
+  },
+  "all": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 1,
+   "owner_delete": 1,
+   "gate_crash": 1
+  }
+ },
+ "asset": "x",
+ "results": {
+  "gate only [all]": {
+   "states": 1887230,
+   "edges": 11950065,
+   "seconds": 634.86,
+   "safety_violations": {},
+   "safety_ok": true,
+   "l1_ok": true,
+   "l1_stuck_states": 0,
+   "l1_counterexample": null,
+   "configuration": "gate only",
+   "profile": "all",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 1,
+    "owner_delete": 1,
+    "gate_crash": 1
+   },
+   "modes": {
+    "gate": true,
+    "revocation": "gate_only",
+    "usage_control": true,
+    "binding": "required",
+    "scope": "subject_asset",
+    "block_resubscribe": true,
+    "max_subs": 8
+   },
+   "options": {}
+  }
+ }
+}

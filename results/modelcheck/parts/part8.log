@@ -1,0 +1,10 @@
+      ... 2000000 states, queue 549100, 549s
+full, reconciliation read then applied later [failures]                     states=  3771428 safety=OK L1=OK (1367.3s)
+      ... 2000000 states, queue 485238, 532s
+full, reconciliation read then applied later [crash]                        states=  3157622 safety=OK L1=OK (1114.36s)
+      ... 2000000 states, queue 836171, 485s
+      ... 4000000 states, queue 1340549, 1130s
+      ... 6000000 states, queue 1628806, 1864s
+      ... 8000000 states, queue 1527706, 2686s
+      ... 10000000 states, queue 863583, 3616s
+full, reconciliation read then applied later [insider + owner]              states= 10809203 safety=OK L1=OK (4337.01s)

@@ -1,0 +1,183 @@
+# Evaluated deployment of the zeroTrustDT security plane (version 2).
+#
+# Networks (see the deployment figure of the paper):
+#   ztdt_edge   consumer-facing bridge: PEP, IdP, gate (NEP), control plane.
+#               External parties (and the attacker containers of the security
+#               tests) live here. The broker is NOT on it. Every administrative
+#               and plane-internal route requires the plane key (plane.env,
+#               generated per deployment by the harness, never archived).
+#   ztdt_data   internal (no route out): broker, its database, PEP, gate,
+#               control plane, fault-injection proxy.
+#   ztdt_ctrl   internal: IdP, PEP, gate, control plane.
+#   ztdt_egress bridge that gives the broker a route to consumers. The broker is
+#               attached to it only in the arms WITHOUT the gate (direct
+#               notifications); the harness connects/disconnects it per arm.
+#
+# CPU pinning on the hybrid i9-13950HX: P-cores 0-15 (two threads per core),
+# E-cores 16-31 (one thread per core). Services are pinned to logical CPUs of
+# the P-cores: broker, its database, gate and PEP to one thread of physical
+# cores of their own; the fault proxy and the control plane share CPU 14 and the
+# IdP uses its sibling thread 15. The host-side workload generator and consumers
+# are pinned to E-cores by the harness (ZTDT_HOST_CPUS, ZTDT_FARM_CPUS).
+name: ztdt
+
+x-plane: &plane
+  image: ztdt-plane:2
+  build:
+    context: ..
+    dockerfile: deploy/Dockerfile
+  restart: "no"
+  ulimits:
+    nofile: {soft: 65536, hard: 65536}
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  env_file: [plane.env]
+  environment: &plane-env
+    ZTDT_CTL_DB: /data/ctl.sqlite3
+
+services:
+  mongo:
+    image: mongo@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef   # 4.4
+    container_name: ztdt-mongo
+    command: --nojournal
+    networks: [ztdt_data]
+    cpuset: "6,8"
+    cpus: "2.0"
+    mem_limit: 4g
+    healthcheck:
+      test: ["CMD", "mongo", "--quiet", "--eval", "db.runCommand('ping').ok"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  orion:
+    image: fiware/orion-ld@sha256:ee3eec931379eac582a55acd04021183fe9ee700f2ecbd995d817c08971018cb   # 1.13.0-PRE-1885 (see results/incidents/README.md)
+    container_name: ztdt-orion
+    hostname: orion
+    command: -dbhost mongo -logLevel WARN -experimental
+    # Orion-LD opens one TCP connection per notification. At several hundred
+    # notifications per second towards one endpoint, client-side TIME_WAIT
+    # sockets exhaust the ephemeral port range (observed: "unable to connect"
+    # bursts). These namespaced sysctls let the container reuse TIME_WAIT ports;
+    # they do not affect the host.
+    sysctls:
+      net.ipv4.tcp_tw_reuse: 1
+      net.ipv4.ip_local_port_range: "1024 65000"
+    networks:
+      ztdt_data:
+        # Fixed: the gate accepts notifications from this address only.
+        ipv4_address: 172.28.0.20
+    cpuset: "2,4"
+    cpus: "2.0"
+    mem_limit: 4g
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  toxiproxy:
+    image: ghcr.io/shopify/toxiproxy@sha256:b44c283298cea49e2defaba1b3028783798346f2a926684e3a345fd8441af3b8   # 2.9.0
+    container_name: ztdt-toxiproxy
+    networks: [ztdt_data, ztdt_edge]
+    ports:
+      - "127.0.0.1:18474:8474"
+    cpuset: "14"
+
+  idp:
+    <<: *plane
+    container_name: ztdt-idp
+    hostname: idp
+    command: ["python", "-m", "security.idp"]
+    networks: [ztdt_edge, ztdt_ctrl]
+    ports: ["127.0.0.1:18005:18005"]
+    cpuset: "15"
+    cpus: "1.0"
+    mem_limit: 512m
+
+  ctl:
+    <<: *plane
+    container_name: ztdt-ctl
+    hostname: ctl
+    command: ["python", "-m", "security.control.ctl"]
+    environment:
+      <<: *plane-env
+      ZTDT_CTL_ORION_URL: http://toxiproxy:21026
+      ZTDT_CTL_NEP_PROXY_URL: http://toxiproxy:28040
+      # The broker is given the gate's address, not its name: Orion-LD 1.12.0
+      # resolving a host name for every notification from concurrent threads
+      # intermittently connected to wrong addresses (ECONNREFUSED/ENETUNREACH)
+      # under load. See results/incidents/README.md.
+      ZTDT_NEP_NOTIFY_BASE: http://172.28.0.10:18030/n
+    volumes:
+      - ctl-data:/data
+    networks: [ztdt_edge, ztdt_ctrl, ztdt_data]
+    ports: ["127.0.0.1:18028:18028"]
+    cpuset: "14"
+    cpus: "1.0"
+    mem_limit: 512m
+
+  nep:
+    <<: *plane
+    container_name: ztdt-nep
+    hostname: nep
+    sysctls:
+      net.ipv4.tcp_tw_reuse: 1
+      net.ipv4.ip_local_port_range: "1024 65000"
+    command: ["python", "-m", "security.nep"]
+    environment:
+      <<: *plane-env
+      ZTDT_NEP_BROKER_ADDRS: 172.28.0.20
+      ZTDT_NEP_STATE: /data/nep.journal
+    volumes:
+      - nep-data:/data
+    networks:
+      ztdt_edge: {}
+      ztdt_ctrl: {}
+      ztdt_data:
+        ipv4_address: 172.28.0.10
+        # A fixed MAC as well: on restart Docker would assign a new one while the
+        # broker's ARP cache still holds the old, and notifications fail until it
+        # expires (observed: delivery did not resume within 10 s of a restart).
+        mac_address: "02:42:ac:1c:00:0a"
+    # 18030: notifications (broker-facing; published for the security tests);
+    # 18040: administration (plane key).
+    ports: ["127.0.0.1:18030:18030", "127.0.0.1:18040:18040"]
+    cpuset: "12"
+    cpus: "1.0"
+    mem_limit: 1g
+
+  pep:
+    <<: *plane
+    container_name: ztdt-pep
+    hostname: pep
+    command: ["python", "-m", "security.pep"]
+    networks: [ztdt_edge, ztdt_ctrl, ztdt_data]
+    # 18027: consumers and gateways; 18041: administration (plane key).
+    ports: ["127.0.0.1:18027:18027", "127.0.0.1:18041:18041"]
+    cpuset: "10"
+    cpus: "1.0"
+    mem_limit: 1g
+
+networks:
+  ztdt_edge:
+    name: ztdt_edge
+  ztdt_data:
+    name: ztdt_data
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+          # Dynamic addresses from 172.28.1.0/24 only: 172.28.0.10 (gate) and
+          # 172.28.0.20 (broker) are fixed and can never be taken by another
+          # container (e.g. an attacker container of the security tests).
+          ip_range: 172.28.1.0/24
+  ztdt_ctrl:
+    name: ztdt_ctrl
+    internal: true
+  ztdt_egress:
+    name: ztdt_egress
+
+volumes:
+  ctl-data:
+  nep-data:

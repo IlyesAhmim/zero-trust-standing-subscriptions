@@ -1,0 +1,20 @@
+full, gate updates WITHOUT versions [failures]                              states=   816690 safety=VIOLATED L1=OK (264.09s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+full, gate updates WITHOUT versions [crash]                                 states=   553938 safety=VIOLATED L1=OK (176.66s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+full, gate updates WITHOUT versions [gate crash]                            states=  1112212 safety=VIOLATED L1=OK (361.22s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+full, gate updates WITHOUT versions [insider + owner]                       states=  1277991 safety=VIOLATED L1=OK (424.75s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> usage violation of a -> gate block urn:ngsi-ld:Subscription:s1 v2 -> gate allow urn:ngsi-ld:Subscription:s1 v1

@@ -1,0 +1,821 @@
+2026-10-05T21:25:13.840614645Z W: 000001.245: rest.cpp[360]: httpHeaderGet: 'unsupported' HTTP header: 'Accept-Encoding', value 'identity'
+2026-10-05T21:25:13.840645269Z W: 000001.245: rest.cpp[1629]: connectionTreat: orionldState.in.contentType: None
+2026-10-05T21:25:14.247089751Z W: 000001.651: rest.cpp[360]: httpHeaderGet: 'unsupported' HTTP header: 'Accept-Encoding', value 'identity'
+2026-10-05T21:25:14.247106950Z W: 000001.651: rest.cpp[1629]: connectionTreat: orionldState.in.contentType: None
+2026-10-05T21:25:14.981987713Z E: 000002.386: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:25:14.984065538Z E: 000002.388: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:25:15.027679794Z E: 000002.432: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:25:15.071342940Z E: 000002.475: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:25:15.114444129Z E: 000002.519: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:25:15.156633909Z E: 000002.561: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:25:15.199795442Z E: 000002.604: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:25:15.243454742Z E: 000002.647: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:25:15.286684329Z E: 000002.691: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:25:15.330106705Z E: 000002.734: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:25:15.373510366Z E: 000002.777: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:25:15.416684031Z E: 000002.821: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:25:15.460871050Z E: 000002.865: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:25:15.505017696Z E: 000002.909: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:25:15.548866890Z E: 000002.953: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:25:15.592375416Z E: 000002.996: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:25:15.636317146Z E: 000003.040: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:25:15.679475743Z E: 000003.083: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:25:15.721838270Z E: 000003.126: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:25:15.764245297Z E: 000003.168: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:25:18.019608366Z E: 000005.423: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:18.019635104Z E: 000005.424: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:25:19.051013103Z E: 000006.455: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:19.051054504Z E: 000006.455: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:25:19.198474793Z E: 000006.602: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:19.198504156Z E: 000006.602: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:25:20.397661752Z E: 000007.802: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:20.397691644Z E: 000007.802: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:25:21.696463532Z E: 000009.101: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-0 (status: 404)
+2026-10-05T21:25:22.927242812Z E: 000010.331: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:22.927254696Z E: 000010.331: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:23.730845332Z E: 000011.135: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:23.730873613Z E: 000011.135: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:24.029485506Z E: 000011.434: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:24.029530205Z E: 000011.434: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:24.852573056Z E: 000012.257: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:24.852609599Z E: 000012.257: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:24.987327311Z E: 000012.391: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:24.987351201Z E: 000012.391: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:26.206885832Z E: 000013.611: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:26.206906293Z E: 000013.611: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:26.210399454Z E: 000013.615: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:26.210413459Z E: 000013.615: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:26.247314014Z E: 000013.651: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:26.247338190Z E: 000013.651: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:27.050246195Z E: 000014.454: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:27.050266918Z E: 000014.454: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:25:27.469336733Z E: 000014.873: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:27.469364256Z E: 000014.873: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:27.520275296Z E: 000014.924: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:27.520292057Z E: 000014.924: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:28.383413335Z E: 000015.787: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:28.383437415Z E: 000015.788: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:25:31.515392665Z E: 000018.919: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:25:31.518257053Z E: 000018.922: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:25:31.562846385Z E: 000018.967: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:25:31.606451931Z E: 000019.010: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:25:31.649630486Z E: 000019.054: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:25:31.693084468Z E: 000019.097: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:25:31.736849559Z E: 000019.141: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:25:31.781186917Z E: 000019.185: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:25:31.824683086Z E: 000019.229: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:25:31.868056118Z E: 000019.272: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:25:31.912811812Z E: 000019.317: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:25:31.957115065Z E: 000019.361: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:25:32.000990759Z E: 000019.405: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:25:32.044675190Z E: 000019.449: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:25:32.088327159Z E: 000019.492: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:25:32.131837822Z E: 000019.536: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:25:32.176167918Z E: 000019.580: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:25:32.220105064Z E: 000019.624: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:25:32.263841300Z E: 000019.668: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:25:32.308077887Z E: 000019.712: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:25:39.019732480Z E: 000026.424: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-1 (status: 404)
+2026-10-05T21:25:48.172635627Z E: 000035.577: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:25:48.175156374Z E: 000035.579: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:25:48.218801579Z E: 000035.623: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:25:48.263043749Z E: 000035.667: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:25:48.306862617Z E: 000035.711: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:25:48.350909575Z E: 000035.755: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:25:48.395015165Z E: 000035.799: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:25:48.439904426Z E: 000035.844: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:25:48.483995333Z E: 000035.888: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:25:48.527632286Z E: 000035.932: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:25:48.570512663Z E: 000035.974: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:25:48.614194197Z E: 000036.018: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:25:48.657751238Z E: 000036.062: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:25:48.702664856Z E: 000036.107: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:25:48.745982284Z E: 000036.150: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:25:48.789996745Z E: 000036.194: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:25:48.834070700Z E: 000036.238: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:25:48.877706806Z E: 000036.282: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:25:48.920774265Z E: 000036.325: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:25:48.964892477Z E: 000036.369: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:25:51.373777952Z E: 000038.778: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:51.373806405Z E: 000038.778: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:25:52.793881720Z E: 000040.198: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:52.793918407Z E: 000040.198: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:25:52.850008497Z E: 000040.254: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:52.850038559Z E: 000040.254: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:25:54.507750247Z E: 000041.912: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:54.507775107Z E: 000041.912: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:25:54.661747993Z E: 000042.066: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:54.661759775Z E: 000042.066: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:54.883980426Z E: 000042.288: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-2 (status: 404)
+2026-10-05T21:25:55.499500194Z E: 000042.904: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:55.499514699Z E: 000042.904: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.245304434Z E: 000043.649: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.245328811Z E: 000043.649: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.659725890Z E: 000044.064: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.659748034Z E: 000044.064: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.749256959Z E: 000044.153: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.749278013Z E: 000044.153: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.753271944Z E: 000044.157: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.753289728Z E: 000044.157: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.758810250Z E: 000044.163: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.758846583Z E: 000044.163: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:56.888486217Z E: 000044.293: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:56.888503570Z E: 000044.293: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.116904277Z E: 000044.521: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.116919297Z E: 000044.521: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.351385696Z E: 000044.755: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.351400090Z E: 000044.755: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.362513651Z E: 000044.767: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.362525160Z E: 000044.767: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.364527377Z E: 000044.769: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.364540040Z E: 000044.769: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.415098130Z E: 000044.819: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.415112323Z E: 000044.819: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:57.645392180Z E: 000045.049: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:57.645417505Z E: 000045.049: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:58.188750660Z E: 000045.593: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:58.188763414Z E: 000045.593: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:58.316546493Z E: 000045.721: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:58.316559665Z E: 000045.721: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:58.457831148Z E: 000045.861: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:58.457862742Z E: 000045.861: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:58.464148110Z E: 000045.868: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:58.464168003Z E: 000045.868: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:59.361281565Z E: 000046.765: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:25:59.361300904Z E: 000046.765: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:25:59.362568282Z E: 000046.767: mhdConnectionTreat.cpp[236]: payloadEmptyCheck: ***** ERROR: payload missing: (null) (status: 400)
+2026-10-05T21:25:59.364538804Z X: 000046.768: orionldState.cpp[390]: orionldStateDelayedFreeEnqueue: DFREE: Internal Error (the size of orionldState.delayedFreeVec needs to be augmented (delayedFreeVecIndex=1000, delayedFreeVecSize=1001))
+2026-10-05T21:28:24.811877753Z W: 000001.240: rest.cpp[360]: httpHeaderGet: 'unsupported' HTTP header: 'Accept-Encoding', value 'identity'
+2026-10-05T21:28:24.811898171Z W: 000001.240: rest.cpp[1629]: connectionTreat: orionldState.in.contentType: None
+2026-10-05T21:28:25.427317414Z W: 000001.856: rest.cpp[360]: httpHeaderGet: 'unsupported' HTTP header: 'Accept-Encoding', value 'identity'
+2026-10-05T21:28:25.427331320Z W: 000001.856: rest.cpp[1629]: connectionTreat: orionldState.in.contentType: None
+2026-10-05T21:28:26.267650899Z E: 000002.696: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:28:26.270123096Z E: 000002.698: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:28:26.313897365Z E: 000002.742: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:28:26.358369264Z E: 000002.787: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:28:26.401530049Z E: 000002.830: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:28:26.445006821Z E: 000002.873: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:28:26.488538639Z E: 000002.917: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:28:26.531927107Z E: 000002.960: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:28:26.575720132Z E: 000003.004: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:28:26.618414500Z E: 000003.047: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:28:26.662237788Z E: 000003.091: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:28:26.705631255Z E: 000003.134: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:28:26.749998727Z E: 000003.178: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:28:26.793620998Z E: 000003.222: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:28:26.836686859Z E: 000003.265: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:28:26.880146801Z E: 000003.308: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:28:26.925016625Z E: 000003.353: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:28:26.969219606Z E: 000003.397: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:28:27.012380306Z E: 000003.441: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:28:27.055823016Z E: 000003.484: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:28:28.819531630Z E: 000005.248: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:28.819563683Z E: 000005.248: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:28:29.225243093Z E: 000005.654: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:29.225273140Z E: 000005.654: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:28:29.312337608Z E: 000005.741: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:29.312354892Z E: 000005.741: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:30.339876162Z E: 000006.768: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:30.339915401Z E: 000006.768: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:28:30.340632448Z E: 000006.769: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:30.340654092Z E: 000006.769: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:28:31.838559762Z E: 000008.267: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:31.838594333Z E: 000008.267: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:31.876497872Z E: 000008.305: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:31.876527203Z E: 000008.305: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:32.607187644Z E: 000009.036: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:32.607222660Z E: 000009.036: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:28:32.795451318Z E: 000009.224: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:32.795474383Z E: 000009.224: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-0': Connection refused)
+2026-10-05T21:28:32.984922863Z E: 000009.413: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-0 (status: 404)
+2026-10-05T21:28:33.127307251Z E: 000009.556: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:33.127330259Z E: 000009.556: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:34.311646448Z E: 000010.740: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:34.311662533Z E: 000010.740: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:34.834295382Z E: 000011.263: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:34.834315185Z E: 000011.263: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:28:35.438535197Z E: 000011.867: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:35.438567497Z E: 000011.867: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:35.519394412Z E: 000011.948: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:35.519412605Z E: 000011.948: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:28:35.665594345Z E: 000012.094: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:35.665626368Z E: 000012.094: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:35.984205034Z E: 000012.413: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:35.984227458Z E: 000012.413: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:36.228557258Z E: 000012.657: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:36.228573696Z E: 000012.657: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:36.244387680Z E: 000012.673: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:36.244407837Z E: 000012.673: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:37.114604895Z E: 000013.543: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:37.114625811Z E: 000013.543: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:38.108486226Z E: 000014.537: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:38.108508733Z E: 000014.537: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.404783965Z E: 000015.833: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.404809036Z E: 000015.833: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.586355372Z E: 000016.015: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.586373897Z E: 000016.015: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.614444906Z E: 000016.043: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.614469528Z E: 000016.043: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.693985096Z E: 000016.122: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.694012200Z E: 000016.123: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.782412720Z E: 000016.211: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.782427031Z E: 000016.211: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Connection refused)
+2026-10-05T21:28:39.896447401Z E: 000016.325: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:28:39.896468229Z E: 000016.325: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-0': Network is unreachable)
+2026-10-05T21:28:42.820004849Z E: 000019.248: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:28:42.822238471Z E: 000019.251: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:28:42.865608403Z E: 000019.294: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:28:42.908628470Z E: 000019.337: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:28:42.952084457Z E: 000019.380: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:28:42.995439285Z E: 000019.424: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:28:43.039013765Z E: 000019.467: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:28:43.083785757Z E: 000019.512: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:28:43.127835287Z E: 000019.556: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:28:43.172428857Z E: 000019.601: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:28:43.216149604Z E: 000019.644: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:28:43.259845216Z E: 000019.688: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:28:43.303507221Z E: 000019.732: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:28:43.346879262Z E: 000019.775: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:28:43.390077960Z E: 000019.819: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:28:43.435037984Z E: 000019.863: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:28:43.479573003Z E: 000019.908: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:28:43.522887581Z E: 000019.951: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:28:43.566976637Z E: 000019.995: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:28:43.611536096Z E: 000020.040: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:28:49.623333052Z E: 000026.052: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-1 (status: 404)
+2026-10-05T21:28:59.431756777Z E: 000035.860: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:28:59.434128999Z E: 000035.863: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:28:59.477880729Z E: 000035.906: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:28:59.521625588Z E: 000035.950: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:28:59.563612743Z E: 000035.992: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:28:59.606381700Z E: 000036.035: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:28:59.651279890Z E: 000036.080: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:28:59.695045281Z E: 000036.123: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:28:59.739038914Z E: 000036.167: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:28:59.782615236Z E: 000036.211: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:28:59.824895253Z E: 000036.253: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:28:59.868476572Z E: 000036.297: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:28:59.913010385Z E: 000036.341: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:28:59.957234424Z E: 000036.385: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:29:00.000835781Z E: 000036.429: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:29:00.045432144Z E: 000036.474: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:29:00.089532836Z E: 000036.518: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:29:00.133175303Z E: 000036.561: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:29:00.177847070Z E: 000036.606: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:29:00.221941660Z E: 000036.650: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:29:02.977095920Z E: 000039.405: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:02.977128803Z E: 000039.405: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:29:06.143623982Z E: 000042.572: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-2 (status: 404)
+2026-10-05T21:29:06.945515392Z E: 000043.374: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:06.945535353Z E: 000043.374: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:07.260238056Z E: 000043.689: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:07.260254629Z E: 000043.689: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Network is unreachable)
+2026-10-05T21:29:07.915631457Z E: 000044.344: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:07.915652704Z E: 000044.344: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:08.019277557Z E: 000044.448: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:08.019288025Z E: 000044.448: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Network is unreachable)
+2026-10-05T21:29:08.343725730Z E: 000044.772: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:08.343749638Z E: 000044.772: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:08.369988686Z E: 000044.798: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:08.370006616Z E: 000044.798: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:09.406455133Z E: 000045.835: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:09.406491257Z E: 000045.835: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Network is unreachable)
+2026-10-05T21:29:09.542771799Z E: 000045.971: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:09.542797447Z E: 000045.971: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:10.657635938Z E: 000047.086: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:10.657673315Z E: 000047.086: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:11.224499069Z E: 000047.653: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:11.224521637Z E: 000047.653: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:12.689698137Z E: 000049.118: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:12.689723172Z E: 000049.118: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:13.216279323Z E: 000049.645: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:13.216294434Z E: 000049.645: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:13.633158689Z E: 000050.062: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:13.633180141Z E: 000050.062: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:13.640797609Z E: 000050.069: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:13.640820680Z E: 000050.069: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:29:15.903812742Z E: 000052.332: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:29:15.905903121Z E: 000052.334: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:29:15.950162829Z E: 000052.379: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:29:15.994066488Z E: 000052.422: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:29:16.038490396Z E: 000052.467: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:29:16.081548429Z E: 000052.510: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:29:16.125871811Z E: 000052.554: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:29:16.169549174Z E: 000052.598: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:29:16.212990661Z E: 000052.641: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:29:16.256942893Z E: 000052.685: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:29:16.300621042Z E: 000052.729: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:29:16.343997536Z E: 000052.772: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:29:16.389392606Z E: 000052.818: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:29:16.432735578Z E: 000052.861: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:29:16.475933934Z E: 000052.904: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:29:16.520036925Z E: 000052.948: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:29:16.564061721Z E: 000052.992: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:29:16.608693679Z E: 000053.037: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:29:16.651900750Z E: 000053.080: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:29:16.695944273Z E: 000053.124: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:29:20.497062333Z E: 000056.925: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:20.497087953Z E: 000056.925: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:22.450373500Z E: 000058.879: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:22.450388909Z E: 000058.879: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:22.537770009Z E: 000058.966: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:22.537796192Z E: 000058.966: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:23.206421902Z E: 000059.635: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:23.206442568Z E: 000059.635: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:23.206449899Z E: 000059.635: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:23.206453005Z E: 000059.635: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:23.349444763Z E: 000059.778: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:23.349456118Z E: 000059.778: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:23.779925878Z E: 000060.208: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:23.779942414Z E: 000060.208: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:24.413975110Z E: 000060.843: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:24.413980657Z E: 000060.843: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:24.720376253Z E: 000061.149: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:24.720401669Z E: 000061.149: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:24.992733576Z E: 000061.421: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:24.992756087Z E: 000061.421: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:24.998743220Z E: 000061.427: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:24.998752224Z E: 000061.427: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:25.004765933Z E: 000061.433: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:25.004775887Z E: 000061.433: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:25.041412206Z E: 000061.470: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:25.041422462Z E: 000061.470: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:25.053597983Z E: 000061.482: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:25.053610006Z E: 000061.482: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:25.153491666Z E: 000061.582: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:25.153514970Z E: 000061.582: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Network is unreachable)
+2026-10-05T21:29:26.073922811Z E: 000062.502: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:26.073937088Z E: 000062.502: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:26.074103644Z E: 000062.503: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:26.074113454Z E: 000062.503: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:26.268811520Z E: 000062.697: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:26.268837664Z E: 000062.697: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:26.277877718Z E: 000062.706: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:26.277904466Z E: 000062.706: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:26.407649628Z E: 000062.836: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:26.407672678Z E: 000062.836: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:27.097385180Z E: 000063.526: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:27.097407808Z E: 000063.526: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:27.430323763Z E: 000063.859: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:27.430343332Z E: 000063.859: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:27.743048833Z E: 000064.171: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:27.743062375Z E: 000064.171: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:27.743354832Z E: 000064.172: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:27.743370094Z E: 000064.172: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:28.291398658Z E: 000064.720: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:28.291420089Z E: 000064.720: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:28.439465451Z E: 000064.868: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:28.439480695Z E: 000064.868: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:29:28.548225929Z E: 000064.977: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:28.548238481Z E: 000064.977: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:29.250299734Z E: 000065.679: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:29.250311962Z E: 000065.679: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:29:32.822479648Z E: 000069.251: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:29:32.824641616Z E: 000069.253: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:29:32.867839445Z E: 000069.296: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:29:32.912177628Z E: 000069.340: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:29:32.955609924Z E: 000069.384: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:29:32.999228249Z E: 000069.427: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:29:33.043197677Z E: 000069.472: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:29:33.086978833Z E: 000069.515: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:29:33.130974143Z E: 000069.559: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:29:33.174879926Z E: 000069.603: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:29:33.218949181Z E: 000069.647: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:29:33.262666035Z E: 000069.691: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:29:33.306004885Z E: 000069.734: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:29:33.350045095Z E: 000069.778: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:29:33.393791066Z E: 000069.822: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:29:33.436825965Z E: 000069.865: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:29:33.480879573Z E: 000069.909: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:29:33.525012637Z E: 000069.953: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:29:33.569578793Z E: 000069.998: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:29:33.612550097Z E: 000070.041: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:29:49.718644561Z E: 000086.147: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:29:49.720941680Z E: 000086.149: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:29:49.764593972Z E: 000086.193: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:29:49.807647025Z E: 000086.236: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:29:49.852047150Z E: 000086.280: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:29:49.896246150Z E: 000086.325: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:29:49.939786177Z E: 000086.368: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:29:49.984845138Z E: 000086.413: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:29:50.029007695Z E: 000086.457: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:29:50.072871542Z E: 000086.501: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:29:50.116969791Z E: 000086.545: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:29:50.160508275Z E: 000086.589: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:29:50.204926994Z E: 000086.633: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:29:50.249078837Z E: 000086.677: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:29:50.293873676Z E: 000086.722: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:29:50.337578053Z E: 000086.766: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:29:50.379973168Z E: 000086.808: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:29:50.427321252Z E: 000086.856: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:29:50.470851629Z E: 000086.899: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:29:50.515197369Z E: 000086.943: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:29:55.289046138Z E: 000091.717: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:55.289076200Z E: 000091.717: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:29:56.479802016Z E: 000092.908: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:56.479821964Z E: 000092.908: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:57.549496352Z E: 000093.978: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:57.549504387Z E: 000093.978: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:29:57.670855178Z E: 000094.099: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:57.670879630Z E: 000094.099: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:57.888575179Z E: 000094.317: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:57.888588503Z E: 000094.317: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:29:57.888610759Z E: 000094.317: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:57.888619343Z E: 000094.317: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:58.440608850Z E: 000094.869: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:58.440626524Z E: 000094.869: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:58.469458389Z E: 000094.898: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:58.469478950Z E: 000094.898: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:29:58.534806543Z E: 000094.963: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:58.534828090Z E: 000094.963: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:58.541630058Z E: 000094.970: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:58.541644703Z E: 000094.970: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:29:59.435780651Z E: 000095.864: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:59.435812742Z E: 000095.864: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:29:59.762836844Z E: 000096.191: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:29:59.762854906Z E: 000096.191: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:00.130194631Z E: 000096.559: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:00.130220346Z E: 000096.559: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:00.264149309Z E: 000096.693: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:00.264167484Z E: 000096.693: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:00.309323673Z E: 000096.738: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:00.309352753Z E: 000096.738: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:00.948316491Z E: 000097.377: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:00.948340624Z E: 000097.377: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:00.998202620Z E: 000097.427: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:00.998225438Z E: 000097.427: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:01.196658609Z E: 000097.625: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:01.196672892Z E: 000097.625: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:01.391269174Z E: 000097.820: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:01.391288634Z E: 000097.820: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Connection refused)
+2026-10-05T21:30:01.513398214Z E: 000097.942: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:01.513417835Z E: 000097.942: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Network is unreachable)
+2026-10-05T21:30:01.560419535Z E: 000097.989: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:01.560445603Z E: 000097.989: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:01.901221116Z E: 000098.330: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:01.901231965Z E: 000098.330: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:02.346230733Z E: 000098.775: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:02.346247819Z E: 000098.775: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:02.359941132Z E: 000098.788: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:02.359955863Z E: 000098.789: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:02.665475757Z E: 000099.094: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:02.665504437Z E: 000099.094: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:02.735608756Z E: 000099.164: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:02.735641968Z E: 000099.164: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Network is unreachable)
+2026-10-05T21:30:03.071783179Z E: 000099.500: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:03.071809466Z E: 000099.500: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:30:03.521521076Z E: 000099.950: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:30:03.521532021Z E: 000099.950: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:31:26.043481980Z E: 000182.472: orionldDeleteSubscription.cpp[60]: orionldDeleteSubscription: ***** ERROR: Subscription not found: urn:ngsi-ld:Subscription:hdr (status: 404)
+2026-10-05T21:43:39.099403566Z W: 000915.528: rest.cpp[360]: httpHeaderGet: 'unsupported' HTTP header: 'Accept-Encoding', value 'identity'
+2026-10-05T21:43:39.099425700Z W: 000915.528: rest.cpp[1629]: connectionTreat: orionldState.in.contentType: None
+2026-10-05T21:43:40.422352625Z E: 000916.851: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:43:40.424945428Z E: 000916.853: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:43:40.468944028Z E: 000916.897: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:43:40.512644331Z E: 000916.941: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:43:40.554250179Z E: 000916.983: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:43:40.596710284Z E: 000917.025: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:43:40.638840134Z E: 000917.067: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:43:40.682301405Z E: 000917.111: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:43:40.726077322Z E: 000917.154: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:43:40.770005897Z E: 000917.198: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:43:40.813590006Z E: 000917.242: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:43:40.856857831Z E: 000917.285: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:43:40.901025373Z E: 000917.329: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:43:40.944923105Z E: 000917.373: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:43:40.988748240Z E: 000917.417: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:43:41.032737716Z E: 000917.461: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:43:41.075950332Z E: 000917.504: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:43:41.120677145Z E: 000917.549: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:43:41.162933048Z E: 000917.591: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:43:41.208299933Z E: 000917.637: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:43:57.386894365Z E: 000933.815: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:43:57.389598878Z E: 000933.818: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:43:57.432631626Z E: 000933.861: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:43:57.475980644Z E: 000933.904: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:43:57.519585698Z E: 000933.948: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:43:57.562407334Z E: 000933.991: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:43:57.605730088Z E: 000934.034: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:43:57.649576067Z E: 000934.078: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:43:57.694074888Z E: 000934.122: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:43:57.737696614Z E: 000934.166: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:43:57.781969764Z E: 000934.210: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:43:57.825521309Z E: 000934.254: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:43:57.868890798Z E: 000934.297: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:43:57.913465731Z E: 000934.342: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:43:57.957121696Z E: 000934.385: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:43:58.000419625Z E: 000934.429: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:43:58.043345937Z E: 000934.472: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:43:58.087069674Z E: 000934.515: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:43:58.130897661Z E: 000934.559: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:43:58.174730090Z E: 000934.603: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:44:00.428384003Z E: 000936.857: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:00.428405641Z E: 000936.857: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Network is unreachable)
+2026-10-05T21:44:04.040099083Z E: 000940.469: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:04.040115990Z E: 000940.469: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:04.105126661Z E: 000940.533: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-1 (status: 404)
+2026-10-05T21:44:04.572837310Z E: 000941.001: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:04.572855614Z E: 000941.001: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:05.599195980Z E: 000942.028: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:05.599227698Z E: 000942.028: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:06.368229273Z E: 000942.797: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:06.368257475Z E: 000942.797: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:06.436261675Z E: 000942.865: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:06.436282437Z E: 000942.865: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:06.782686292Z E: 000943.211: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:06.782708540Z E: 000943.211: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:06.799487772Z E: 000943.228: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:06.799510100Z E: 000943.228: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:07.361132731Z E: 000943.790: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:07.361157977Z E: 000943.790: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:07.804343295Z E: 000944.233: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:07.804375009Z E: 000944.233: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:07.936563670Z E: 000944.365: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:07.936583208Z E: 000944.365: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Network is unreachable)
+2026-10-05T21:44:08.049041489Z E: 000944.477: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:08.049071737Z E: 000944.477: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:08.618217035Z E: 000945.047: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:08.618244074Z E: 000945.047: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:08.863144136Z E: 000945.292: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:08.863169967Z E: 000945.292: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:10.713403354Z E: 000947.142: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:10.713430619Z E: 000947.142: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:11.583357930Z E: 000948.012: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:11.583385342Z E: 000948.012: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:11.769644134Z E: 000948.198: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:11.769666908Z E: 000948.198: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-1': Connection refused)
+2026-10-05T21:44:13.871721018Z E: 000950.300: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:44:13.873618050Z E: 000950.302: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:44:13.917252702Z E: 000950.346: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:44:13.960608253Z E: 000950.389: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:44:14.003685901Z E: 000950.432: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:44:14.046938897Z E: 000950.475: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:44:14.091185051Z E: 000950.519: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:44:14.136716206Z E: 000950.565: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:44:14.180614500Z E: 000950.609: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:44:14.224017528Z E: 000950.652: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:44:14.267999121Z E: 000950.696: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:44:14.311615872Z E: 000950.740: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:44:14.354619718Z E: 000950.783: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:44:14.396557231Z E: 000950.825: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:44:14.440135716Z E: 000950.868: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:44:14.484151741Z E: 000950.913: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:44:14.528121584Z E: 000950.956: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:44:14.571770899Z E: 000951.000: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:44:14.616679169Z E: 000951.045: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:44:14.659923931Z E: 000951.088: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:44:17.124970404Z E: 000953.553: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:17.125010222Z E: 000953.553: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:20.211715772Z E: 000956.640: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:20.211747667Z E: 000956.640: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:20.509087066Z E: 000956.938: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:20.509121736Z E: 000956.938: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-2': Connection refused)
+2026-10-05T21:44:20.587375502Z E: 000957.016: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-2 (status: 404)
+2026-10-05T21:44:21.625910491Z E: 000958.054: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:21.625930175Z E: 000958.054: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:23.067389426Z E: 000959.496: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:23.067415673Z E: 000959.496: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:24.417749720Z E: 000960.846: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:24.417780079Z E: 000960.846: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:25.064142887Z E: 000961.493: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:25.064180617Z E: 000961.493: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:25.100192111Z E: 000961.529: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:25.100209609Z E: 000961.529: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:25.146692338Z E: 000961.575: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:25.146717683Z E: 000961.575: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:25.231213260Z E: 000961.660: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:25.231228258Z E: 000961.660: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:25.331424999Z E: 000961.760: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:25.331445028Z E: 000961.760: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:27.276335700Z E: 000963.705: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:27.276356216Z E: 000963.705: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:27.990656118Z E: 000964.419: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:27.990678238Z E: 000964.419: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:28.184696062Z E: 000964.613: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:28.184719152Z E: 000964.613: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-2': Connection refused)
+2026-10-05T21:44:30.357093098Z E: 000966.785: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:44:30.359260072Z E: 000966.788: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:44:30.402692154Z E: 000966.831: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:44:30.445323856Z E: 000966.874: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:44:30.489014361Z E: 000966.917: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:44:30.532459610Z E: 000966.961: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:44:30.575725712Z E: 000967.004: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:44:30.619049546Z E: 000967.047: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:44:30.662723086Z E: 000967.091: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:44:30.706736563Z E: 000967.135: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:44:30.749665830Z E: 000967.178: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:44:30.792865733Z E: 000967.221: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:44:30.837386808Z E: 000967.266: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:44:30.880383554Z E: 000967.309: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:44:30.923946315Z E: 000967.352: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:44:30.967779923Z E: 000967.396: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:44:31.011796754Z E: 000967.440: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:44:31.056036373Z E: 000967.484: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:44:31.099459880Z E: 000967.528: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:44:31.143163962Z E: 000967.571: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:44:34.945013032Z E: 000971.373: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:34.945040811Z E: 000971.373: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:35.773508958Z E: 000972.202: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:35.773539683Z E: 000972.202: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:35.922097172Z E: 000972.350: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:35.922118936Z E: 000972.351: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:35.961760771Z E: 000972.390: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:35.961786357Z E: 000972.390: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:37.656777330Z E: 000974.085: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:37.656799445Z E: 000974.085: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:38.379484618Z E: 000974.808: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:38.379583105Z E: 000974.808: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Network is unreachable)
+2026-10-05T21:44:38.391553231Z E: 000974.820: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:38.391584032Z E: 000974.820: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:39.074902274Z E: 000975.503: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:39.074937934Z E: 000975.503: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Network is unreachable)
+2026-10-05T21:44:39.170039995Z E: 000975.598: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:39.170078519Z E: 000975.599: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:39.176465305Z E: 000975.605: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:39.176491263Z E: 000975.605: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:39.178160256Z E: 000975.606: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:39.178182475Z E: 000975.606: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:39.926393339Z E: 000976.355: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:39.926411283Z E: 000976.355: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:40.374685145Z E: 000976.803: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:40.374696814Z E: 000976.803: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:40.397863566Z E: 000976.826: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:40.397886272Z E: 000976.826: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:40.725628117Z E: 000977.154: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:40.725656891Z E: 000977.154: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:40.727113146Z E: 000977.156: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:40.727137532Z E: 000977.156: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:40.863179038Z E: 000977.292: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:40.863201061Z E: 000977.292: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:41.391472130Z E: 000977.820: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:41.391493271Z E: 000977.820: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:41.394420103Z E: 000977.823: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:41.394443117Z E: 000977.823: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:41.394806931Z E: 000977.823: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:41.394904782Z E: 000977.823: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:41.714254466Z E: 000978.143: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:41.714284229Z E: 000978.143: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:41.802935602Z E: 000978.231: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:41.802992489Z E: 000978.231: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.194359238Z E: 000978.623: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.194371484Z E: 000978.623: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:42.315518748Z E: 000978.744: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.315537083Z E: 000978.744: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Network is unreachable)
+2026-10-05T21:44:42.536152077Z E: 000978.965: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.536174107Z E: 000978.965: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.740731965Z E: 000979.169: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.740757996Z E: 000979.169: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.748200687Z E: 000979.177: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.748224297Z E: 000979.177: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.748331698Z E: 000979.177: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.748341108Z E: 000979.177: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.776743789Z E: 000979.205: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.776756739Z E: 000979.205: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.796589794Z E: 000979.225: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.796604344Z E: 000979.225: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.855394661Z E: 000979.284: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.855416375Z E: 000979.284: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.871505543Z E: 000979.300: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.871522269Z E: 000979.300: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:42.895631296Z E: 000979.324: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.895640058Z E: 000979.324: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.908278249Z E: 000979.337: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.908312984Z E: 000979.337: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.992076328Z E: 000979.421: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.992093552Z E: 000979.421: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:42.992250562Z E: 000979.421: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.992256062Z E: 000979.421: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.992304871Z E: 000979.421: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.992308743Z E: 000979.421: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:42.994550188Z E: 000979.423: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:42.994563465Z E: 000979.423: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.006463410Z E: 000979.435: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.006474517Z E: 000979.435: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.067585290Z E: 000979.496: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.067605169Z E: 000979.496: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:43.096947861Z E: 000979.525: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.096963942Z E: 000979.526: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:43.097137346Z E: 000979.526: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.097140992Z E: 000979.526: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.139543511Z E: 000979.568: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.139776843Z E: 000979.568: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.141144167Z E: 000979.570: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.141157798Z E: 000979.570: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:43.141382442Z E: 000979.570: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.141392334Z E: 000979.570: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.165492717Z E: 000979.594: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.165521721Z E: 000979.594: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.230225289Z E: 000979.659: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.230236099Z E: 000979.659: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.309784181Z E: 000979.738: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.309796974Z E: 000979.738: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.317626250Z E: 000979.746: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.317636310Z E: 000979.746: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:43.612990876Z E: 000980.042: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.613003964Z E: 000980.042: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:43.895271791Z E: 000980.324: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:43.895291654Z E: 000980.324: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-3': Connection refused)
+2026-10-05T21:44:44.140401302Z E: 000980.569: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:44.140422120Z E: 000980.569: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:44.344276214Z E: 000980.773: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:44.344341145Z E: 000980.773: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:44.352535158Z E: 000980.781: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:44:44.352550684Z E: 000980.781: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-3': Connection refused)
+2026-10-05T21:44:46.842910152Z E: 000983.271: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:44:46.845535105Z E: 000983.274: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:44:46.889038328Z E: 000983.317: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:44:46.933615903Z E: 000983.362: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:44:46.976808703Z E: 000983.405: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:44:47.020756742Z E: 000983.449: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:44:47.064765919Z E: 000983.493: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:44:47.108859190Z E: 000983.537: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:44:47.152639829Z E: 000983.581: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:44:47.196189582Z E: 000983.625: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:44:47.240144597Z E: 000983.669: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:44:47.283745801Z E: 000983.712: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:44:47.327249658Z E: 000983.756: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:44:47.370969769Z E: 000983.799: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:44:47.415095064Z E: 000983.843: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:44:47.458942430Z E: 000983.887: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:44:47.502848436Z E: 000983.931: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:44:47.547135513Z E: 000983.975: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:44:47.590621531Z E: 000984.019: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:44:47.634058743Z E: 000984.062: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:44:53.649285613Z E: 000990.078: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-4 (status: 404)
+2026-10-05T21:45:03.501751500Z E: 000999.930: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:45:03.503774270Z E: 000999.932: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:45:03.546592965Z E: 000999.975: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:45:03.589454136Z E: 001000.018: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:45:03.633521234Z E: 001000.062: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:45:03.675710055Z E: 001000.104: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:45:03.718898445Z E: 001000.147: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:45:03.762866328Z E: 001000.191: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:45:03.807197379Z E: 001000.235: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:45:03.851836260Z E: 001000.280: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:45:03.895884295Z E: 001000.324: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:45:03.939821780Z E: 001000.368: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:45:03.983922032Z E: 001000.412: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:45:04.028162438Z E: 001000.456: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:45:04.072014900Z E: 001000.500: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:45:04.116010021Z E: 001000.544: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:45:04.160011892Z E: 001000.588: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:45:04.204277957Z E: 001000.633: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:45:04.248147199Z E: 001000.676: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:45:04.291914740Z E: 001000.720: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:45:07.297993199Z E: 001003.726: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:07.298026805Z E: 001003.726: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-5': Network is unreachable)
+2026-10-05T21:45:08.024823368Z E: 001004.453: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:08.024853193Z E: 001004.453: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:45:08.545127136Z E: 001004.974: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:08.545152605Z E: 001004.974: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-5': Connection refused)
+2026-10-05T21:45:09.981699627Z E: 001006.410: orionldGetSubscription.cpp[281]: orionldGetSubscription: ***** ERROR: subscription not found: urn:ngsi-ld:Subscription:victim-5 (status: 404)
+2026-10-05T21:45:19.909394491Z E: 001016.338: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00000 (status: 409)
+2026-10-05T21:45:19.911821611Z E: 001016.340: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00001 (status: 409)
+2026-10-05T21:45:19.955279308Z E: 001016.384: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00002 (status: 409)
+2026-10-05T21:45:19.998926195Z E: 001016.427: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00003 (status: 409)
+2026-10-05T21:45:20.042774802Z E: 001016.471: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00004 (status: 409)
+2026-10-05T21:45:20.086854414Z E: 001016.515: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00005 (status: 409)
+2026-10-05T21:45:20.130730731Z E: 001016.559: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00006 (status: 409)
+2026-10-05T21:45:20.175154964Z E: 001016.603: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00007 (status: 409)
+2026-10-05T21:45:20.219000533Z E: 001016.647: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00008 (status: 409)
+2026-10-05T21:45:20.262762446Z E: 001016.691: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00009 (status: 409)
+2026-10-05T21:45:20.307097871Z E: 001016.735: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00010 (status: 409)
+2026-10-05T21:45:20.350429445Z E: 001016.779: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00011 (status: 409)
+2026-10-05T21:45:20.393700517Z E: 001016.822: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00012 (status: 409)
+2026-10-05T21:45:20.438134910Z E: 001016.867: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00013 (status: 409)
+2026-10-05T21:45:20.481672768Z E: 001016.910: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00014 (status: 409)
+2026-10-05T21:45:20.526805391Z E: 001016.955: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00015 (status: 409)
+2026-10-05T21:45:20.570859482Z E: 001016.999: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00016 (status: 409)
+2026-10-05T21:45:20.614994985Z E: 001017.043: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00017 (status: 409)
+2026-10-05T21:45:20.658817237Z E: 001017.087: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00018 (status: 409)
+2026-10-05T21:45:20.703201807Z E: 001017.131: orionldPostEntities.cpp[168]: orionldPostEntities: ***** ERROR: Entity already exists: urn:ngsi-ld:TrafficFlowObserved:eroad-00019 (status: 409)
+2026-10-05T21:45:22.745474527Z E: 001019.174: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:22.745491756Z E: 001019.174: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Network is unreachable)
+2026-10-05T21:45:23.985309178Z E: 001020.414: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:23.985343821Z E: 001020.414: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:25.331812527Z E: 001021.760: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:25.331843328Z E: 001021.760: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Connection refused)
+2026-10-05T21:45:25.332387431Z E: 001021.761: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:25.332408521Z E: 001021.761: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Network is unreachable)
+2026-10-05T21:45:26.605186980Z E: 001023.034: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:26.605201617Z E: 001023.034: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Connection refused)
+2026-10-05T21:45:27.788476967Z E: 001024.217: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:27.788491218Z E: 001024.217: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Network is unreachable)
+2026-10-05T21:45:27.922646384Z E: 001024.351: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:27.922677189Z E: 001024.351: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:28.547851309Z E: 001024.976: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:28.547860207Z E: 001024.976: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Connection refused)
+2026-10-05T21:45:28.706567717Z E: 001025.135: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:28.706596676Z E: 001025.135: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:28.728569707Z E: 001025.157: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:28.728593419Z E: 001025.157: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:28.740894187Z E: 001025.169: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:28.740904479Z E: 001025.169: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Connection refused)
+2026-10-05T21:45:28.895057581Z E: 001025.323: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:28.895075575Z E: 001025.324: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:29.096047478Z E: 001025.525: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:29.096074779Z E: 001025.525: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:sentinel-6': Connection refused)
+2026-10-05T21:45:29.284256767Z E: 001025.713: orionldServerConnect.cpp[76]: orionldServerConnect: Unable to connect to host/port: nep:18030
+2026-10-05T21:45:29.284271444Z E: 001025.713: httpNotify.cpp[64]: httpNotify: Internal Error (unable to connect to server for notification for subscription 'urn:ngsi-ld:Subscription:victim-6': Connection refused)
+2026-10-05T21:45:30.064168454Z E: 001026.493: mhdConnectionTreat.cpp[236]: payloadEmptyCheck: ***** ERROR: payload missing: (null) (status: 400)
+2026-10-05T21:45:30.065565671Z X: 001026.494: orionldState.cpp[390]: orionldStateDelayedFreeEnqueue: DFREE: Internal Error (the size of orionldState.delayedFreeVec needs to be augmented (delayedFreeVecIndex=1000, delayedFreeVecSize=1001))

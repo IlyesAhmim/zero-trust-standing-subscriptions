@@ -1,0 +1,276 @@
+{
+ "profiles": {
+  "failures": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 2,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 1,
+   "owner_delete": 0,
+   "gate_crash": 0
+  },
+  "gate crash": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 0,
+   "crash": 0,
+   "owner_delete": 0,
+   "gate_crash": 1
+  },
+  "insider + owner": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 0,
+   "owner_delete": 1,
+   "gate_crash": 0
+  },
+  "all": {
+   "sids": 2,
+   "trigger": 1,
+   "fail": 1,
+   "orphan": 1,
+   "crash": 1,
+   "owner_delete": 1,
+   "gate_crash": 1
+  }
+ },
+ "asset": "x",
+ "results": {
+  "legacy (version 1 behaviour) [failures]": {
+   "states": 760,
+   "edges": 1765,
+   "seconds": 0.1,
+   "safety_violations": {
+    "P1": {
+     "message": "P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "usage violation of a"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "provider withdraws a's grant"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 398,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "provider withdraws a's grant"
+   ],
+   "configuration": "legacy (version 1 behaviour)",
+   "profile": "failures",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 2,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": false,
+    "revocation": "legacy",
+    "usage_control": true,
+    "binding": "optional",
+    "scope": "id",
+    "block_resubscribe": false
+   },
+   "options": {}
+  },
+  "legacy (version 1 behaviour) [crash]": {
+   "states": 1197,
+   "edges": 3147,
+   "seconds": 0.17,
+   "safety_violations": {
+    "P1": {
+     "message": "P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "usage violation of a"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "provider withdraws a's grant"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 587,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "provider withdraws a's grant"
+   ],
+   "configuration": "legacy (version 1 behaviour)",
+   "profile": "crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 1,
+    "owner_delete": 0,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": false,
+    "revocation": "legacy",
+    "usage_control": true,
+    "binding": "optional",
+    "scope": "id",
+    "block_resubscribe": false
+   },
+   "options": {}
+  },
+  "legacy (version 1 behaviour) [gate crash]": {
+   "states": 492,
+   "edges": 1139,
+   "seconds": 0.06,
+   "safety_violations": {
+    "P1": {
+     "message": "P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "usage violation of a"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "provider withdraws a's grant"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 232,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "provider withdraws a's grant"
+   ],
+   "configuration": "legacy (version 1 behaviour)",
+   "profile": "gate crash",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 0,
+    "crash": 0,
+    "owner_delete": 0,
+    "gate_crash": 1
+   },
+   "modes": {
+    "gate": false,
+    "revocation": "legacy",
+    "usage_control": true,
+    "binding": "optional",
+    "scope": "id",
+    "block_resubscribe": false
+   },
+   "options": {}
+  },
+  "legacy (version 1 behaviour) [insider + owner]": {
+   "states": 4488,
+   "edges": 15742,
+   "seconds": 0.8,
+   "safety_violations": {
+    "P1": {
+     "message": "P1 urn:ngsi-ld:Subscription:s1 recorded REVOKED but present at the broker",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "usage violation of a"
+     ]
+    },
+    "P5": {
+     "message": "P5 urn:ngsi-ld:Subscription:s1 (ACTIVE) deliverable, unauthorised, nothing pending",
+     "trace": [
+      "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+      "broker creates urn:ngsi-ld:Subscription:s1",
+      "ctl learns created(urn:ngsi-ld:Subscription:s1,True)",
+      "provider withdraws a's grant"
+     ]
+    }
+   },
+   "safety_ok": false,
+   "l1_ok": false,
+   "l1_stuck_states": 1748,
+   "l1_counterexample": [
+    "a subscribes urn:ngsi-ld:Subscription:s1 (ok)",
+    "broker creates urn:ngsi-ld:Subscription:s1",
+    "provider withdraws a's grant"
+   ],
+   "configuration": "legacy (version 1 behaviour)",
+   "profile": "insider + owner",
+   "subjects": [
+    "a"
+   ],
+   "budgets": {
+    "sids": 2,
+    "trigger": 1,
+    "fail": 1,
+    "orphan": 1,
+    "crash": 0,
+    "owner_delete": 1,
+    "gate_crash": 0
+   },
+   "modes": {
+    "gate": false,
+    "revocation": "legacy",
+    "usage_control": true,
+    "binding": "optional",
+    "scope": "id",
+    "block_resubscribe": false
+   },
+   "options": {}
+  }
+ }
+}

@@ -1,0 +1,6 @@
+gate journal disabled (/data/nep.journal): [Errno 13] Permission denied: '/data'
+.
+----------------------------------------------------------------------
+Ran 1 test in 357.267s
+
+OK

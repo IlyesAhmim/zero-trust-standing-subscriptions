@@ -1,0 +1,35 @@
+{
+  "@context": "http://www.w3.org/ns/odrl.jsonld",
+  "uid": "policy:eroad:traffic-analytics-rate",
+  "@type": "Agreement",
+  "comment": "Usage policy governing a consumer's subscription to traffic-flow context. Bounds the consumption rate (T9), limits the declared purpose (T8), and treats silence as a violation (T11).",
+  "remedy": "revokeSubscription",
+  "permission": [
+    {
+      "target": "TrafficFlowObserved",
+      "assignee": "consumer-analytics",
+      "action": "use",
+      "constraint": [
+        {
+          "leftOperand": "count",
+          "operator": "lteq",
+          "rightOperand": 60,
+          "windowSeconds": 10,
+          "comment": "At most 60 consumption operations per 10-second window. The legitimate workload of the experiment runs at 4 Hz, i.e. 40 per window, so a compliant consumer stays comfortably below the bound and only a genuine burst crosses it."
+        },
+        {
+          "leftOperand": "purpose",
+          "operator": "eq",
+          "rightOperand": "trafficAnalytics",
+          "comment": "Purpose limitation: the data is released for traffic analytics only."
+        },
+        {
+          "leftOperand": "event",
+          "operator": "lteq",
+          "rightOperand": 15,
+          "comment": "Liveness: more than 15s without a trace is itself a violation."
+        }
+      ]
+    }
+  ]
+}

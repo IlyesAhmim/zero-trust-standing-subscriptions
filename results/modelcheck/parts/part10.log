@@ -1,0 +1,4 @@
+      ... 2000000 states, queue 69, 682s
+      ... 4000000 states, queue 57, 1456s
+      ... 6000000 states, queue 41, 2314s
+full (gate + confirmed, subject x asset) [all]                              states=  6809980 safety=OK L1=OK (2751.7s)

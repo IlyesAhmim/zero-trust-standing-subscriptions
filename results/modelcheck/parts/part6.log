@@ -1,0 +1,28 @@
+full, gate updates can be lost (v2.0 executor) [failures]                   states=   668788 safety=VIOLATED L1=OK (235.7s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+full, gate updates can be lost (v2.0 executor) [crash]                      states=   441780 safety=VIOLATED L1=OK (146.9s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+full, gate updates can be lost (v2.0 executor) [gate crash]                 states=   497050 safety=VIOLATED L1=OK (175.57s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost
+full, gate updates can be lost (v2.0 executor) [insider + owner]            states=   874695 safety=VIOLATED L1=OK (307.98s)
+    P2 urn:ngsi-ld:Subscription:s1 in PENDING but allowed at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P2G urn:ngsi-ld:Subscription:s1 (PENDING) allowed at the gate outside Gamma, no newer block pending
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate allow urn:ngsi-ld:Subscription:s1 v1 -> usage violation of a -> gate update block urn:ngsi-ld:Subscription:s1 v2 lost
+    P6 urn:ngsi-ld:Subscription:s1 live and authorised but shut at the gate
+      trace: a subscribes urn:ngsi-ld:Subscription:s1 (ok) -> gate update allow urn:ngsi-ld:Subscription:s1 v1 lost

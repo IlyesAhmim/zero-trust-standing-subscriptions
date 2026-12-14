@@ -1,0 +1,20 @@
+gate journal disabled (/data/nep.journal): [Errno 13] Permission denied: '/data'
+.................................../home/postdoc/Bureau/IEEE transactions/TDSC_submission/artifact/tests/test_v2.py:293: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpiqeephoj/journal' mode='a' encoding='utf-8'>
+  nep.STATE.journal = nep.Journal(os.path.join(self.tmp, "j"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.............../home/linuxbrew/.linuxbrew/opt/python@3.14/lib/python3.14/unittest/case.py:615: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=6, laddr=('127.0.0.1', 51688), raddr=('127.0.0.1', 40751)>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.................
+----------------------------------------------------------------------
+Ran 67 tests in 62.539s
+
+OK
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=6, laddr=('127.0.0.1', 45256), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=6, laddr=('127.0.0.1', 45290), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 45276), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 45300), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=7, family=2, type=1, proto=6, laddr=('127.0.0.1', 45128), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 45220), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=13, family=2, type=1, proto=6, laddr=('127.0.0.1', 45264), raddr=('127.0.0.1', 33513)>
+<sys>:0: ResourceWarning: unclosed <socket.socket fd=14, family=2, type=1, proto=6, laddr=('127.0.0.1', 45228), raddr=('127.0.0.1', 33513)>

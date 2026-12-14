@@ -1,0 +1,300 @@
+{
+  "packaged_on": "2026-12-11",
+  "source_package": "TDSC_submission",
+  "source_git_commit": "b18298836cd1d8911695803dbd04fa744cec20a1",
+  "original_campaign_tag": "v2.1-campaign",
+  "portability_tag": "v2.1.1-portability",
+  "reference_pdf_name": "IEEE_TNSM-4.pdf",
+  "reference_pdf_sha256": "2c3490a6b5e5b84f300bf85c9316bd156c1c38184a0feb4e62b6112582b894c6",
+  "scope": "Existing local research artifact, packaged without algorithm or experiment changes. PDF manuscript source is not included.",
+  "files": [
+    {
+      "file": "artifact/LICENSE",
+      "sha256": "e0cf676121bdcfd81c84d2a3120bde865576322e9ad37e2a0915dbdc3c16a454"
+    },
+    {
+      "file": "artifact/README.md",
+      "sha256": "836cb81e088d5d85d9322d8202af7bd033bb4f7b3001da3a649e21d4daafb002"
+    },
+    {
+      "file": "artifact/analysis/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/analysis/bursty.py",
+      "sha256": "a65428b0f4ba8991f25d8c61d4360fd33e5680db50fc9fce6b26539ed20926d3"
+    },
+    {
+      "file": "artifact/analysis/common.py",
+      "sha256": "ad86f64fcf8079a861e2bea736fffb9af011be51cf72ab10290e6d004820d9b0"
+    },
+    {
+      "file": "artifact/analysis/cost.py",
+      "sha256": "67d9a8c6eb32a29bc222156a5c8198b0099d26877d7fd3ab90fb15aae49b0814"
+    },
+    {
+      "file": "artifact/analysis/exposure.py",
+      "sha256": "c984874825eafc12dec5bb2b6585e8ed2966da59627a53bc357cb7c97e382595"
+    },
+    {
+      "file": "artifact/analysis/faults.py",
+      "sha256": "389f1ab2e2f8d987a48734927ab036a84bb43081c362661a39898202fc03460c"
+    },
+    {
+      "file": "artifact/analysis/make_all.py",
+      "sha256": "263bf3f5cd98bc5706f9ce1eb9d80f84ac7320bf02e110c49161b6ab138cdb24"
+    },
+    {
+      "file": "artifact/analysis/portability.py",
+      "sha256": "3b96b1b024881fd8f7267a2ecc6a63788bc41b48bb4e98ee3e0a26c322c0225e"
+    },
+    {
+      "file": "artifact/analysis/scale.py",
+      "sha256": "f42b579f7d486386dbad5273b0c29b253175d8dbdf8d2b3ea32db53ca57e65be"
+    },
+    {
+      "file": "artifact/analysis/security_table.py",
+      "sha256": "1164e4effaf78bf682ed302257bf1d81956a86c4caf23a5cc06577b8226ff4a2"
+    },
+    {
+      "file": "artifact/analysis/stability.py",
+      "sha256": "cd9df9bea86f587a80434e0e2af901fb07770f5d4c0c8ab7f845a7dcebdd8ebc"
+    },
+    {
+      "file": "artifact/analysis/supp_tables.py",
+      "sha256": "a82e04bfee063ce94215f1ed6c630c9126a29783c3a09c3b9c748305dcdbd231"
+    },
+    {
+      "file": "artifact/benchmark/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/benchmark/consumer.py",
+      "sha256": "412ae161ff9b180a66f5273af9bf4f19d111978b531b9bf97bc0b806ea48e299"
+    },
+    {
+      "file": "artifact/benchmark/exp_cost.py",
+      "sha256": "960a965fad5a5a92dd82229e6a3ec70919967d6a154d6dcc00e36baf65087396"
+    },
+    {
+      "file": "artifact/benchmark/exp_exposure.py",
+      "sha256": "9c44e096aa45b869385d5609f2f1d6ca67936a06b639dbdeddbeb8f9470f3f15"
+    },
+    {
+      "file": "artifact/benchmark/exp_faults.py",
+      "sha256": "91992ea185b0ce2e6bb6a1f790ee5e99f240eb20cb60f96d337c8bd0fba93ced"
+    },
+    {
+      "file": "artifact/benchmark/exp_portability.py",
+      "sha256": "8871f9ce5efac70265bc360b9fe62d539276d7cda56a95a80f275dcf29a00733"
+    },
+    {
+      "file": "artifact/benchmark/exp_scale.py",
+      "sha256": "d8e391ca3e1928d4bced67eb27a958ee89c2e415178ed26c4a9ec8bf413455d0"
+    },
+    {
+      "file": "artifact/benchmark/exp_security.py",
+      "sha256": "1771610c6e7d87ec517d7ee2257f5b59e262c174148770cb93762c074c2ece1e"
+    },
+    {
+      "file": "artifact/benchmark/harness.py",
+      "sha256": "854bd4e1eeb48f9a9abc3bc3abee7da2da281704c65e0368e7fc363c1c9f990b"
+    },
+    {
+      "file": "artifact/benchmark/loadgen.py",
+      "sha256": "d716f535ccb18c6b3bb0eb11d37c91496b53735fcc47d623f53029083e8910b8"
+    },
+    {
+      "file": "artifact/benchmark/mmpp.py",
+      "sha256": "a046861fd285cd4d15eab31abb2cb7cf7bd5a0c8f44009beead6318ae43c0d81"
+    },
+    {
+      "file": "artifact/config/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/config/config.py",
+      "sha256": "e1c51c219366765fb16acbc3b943c0337b51709d22083ebe315b179163c3b72a"
+    },
+    {
+      "file": "artifact/deploy/Dockerfile",
+      "sha256": "0abb3f402da575017d8fb8c7f10d64c54605807a39c6712f0702635f7660b28b"
+    },
+    {
+      "file": "artifact/deploy/docker-compose.scorpio.yml",
+      "sha256": "2737f30bf348fd78912ef8a48d98d5feee78bb7d179672ce3e0f12feb30d6485"
+    },
+    {
+      "file": "artifact/deploy/docker-compose.yml",
+      "sha256": "e2101a83dc6de27a18900f2e32a7edd7d025c58686a981b15a72025b2a7513f8"
+    },
+    {
+      "file": "artifact/legacy_v1/README.md",
+      "sha256": "a30d5bf00c5818b36a57b67f84239313d32e3370fef42cd03324a7d7b12f413c"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/plots/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/plots/fig_ccdf.pdf",
+      "sha256": "2121f424be14e9733b690ea6e9f7f45525925e457a3a1e463d9ba52ae0345833"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/plots/fig_exposure.pdf",
+      "sha256": "2affa0d669121f0d33c825e56a391f616cdecc50f7a0830062e783129dee3ec6"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/plots/fig_trust.pdf",
+      "sha256": "8a323174757a8b64c03e9d7dfef962d1b3d5e588bd415b07ef1b20fd7e0ef03f"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/report.py",
+      "sha256": "3c622e3834a1c1d48d03c6892936a2b85df7f3fb9fad7b69247806469f5e2d19"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/stats.py",
+      "sha256": "dbe7b0fe199919ad4ff6e4a534f521d9e481d2c25048911a5f9394e9513696bb"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/tables/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/legacy_v1/analysis/tables/results.tex",
+      "sha256": "d4c87be2bfa040ecff1549c5c149bdbef530668f6c16bc37bf53d4db3ef2b46b"
+    },
+    {
+      "file": "artifact/legacy_v1/benchmark/utils.py",
+      "sha256": "edac0b311308ebf8486c4edacf885e01ed712ef0e4085f3ef913d38fc6150e13"
+    },
+    {
+      "file": "artifact/legacy_v1/infrastructure/docker-compose.yml",
+      "sha256": "0ee4e343d0e549ab059311e2d6b20655af7210fa269a167a1a5014c2835adf79"
+    },
+    {
+      "file": "artifact/legacy_v1/infrastructure/run_stack.sh",
+      "sha256": "aa6aede2f74669728300543d324fda1c05533469f4b60da32a7ac8c6a436c822"
+    },
+    {
+      "file": "artifact/legacy_v1/infrastructure/stop_stack.sh",
+      "sha256": "63d05bf77361cc60fe19c1e8a6adbad862c1a5e470504f1f12acfa2dfa185da4"
+    },
+    {
+      "file": "artifact/legacy_v1/main.py",
+      "sha256": "bfd244efbccac056d3a15e4afc0c16c03ded475bedd528054d1dca87fdba787d"
+    },
+    {
+      "file": "artifact/legacy_v1/measures/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/modelcheck/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/modelcheck/explore.py",
+      "sha256": "b41a076b4ba69d579b4bc7f3f0500a4d460f5a9bf3c113a6e7296e2f84735b16"
+    },
+    {
+      "file": "artifact/policies/access_policies.json",
+      "sha256": "16db4003e3e82f3aec801fb08aef65b1710e39e7f2404f770b2b610eccf92ed4"
+    },
+    {
+      "file": "artifact/policies/usage_policy_purpose.json",
+      "sha256": "798eb252d212c605a60ae7a6257b9e56dc906863d51d9b127fa21d198acba06f"
+    },
+    {
+      "file": "artifact/policies/usage_policy_rate.json",
+      "sha256": "55e6ccd202c6f0234a1fb20b40782b556c5887f71e751fdfb57dec5860a89a5a"
+    },
+    {
+      "file": "artifact/requirements.txt",
+      "sha256": "1150457cebffc23b7b59206c1b0248be118921b7b950032e35081fa330f221c5"
+    },
+    {
+      "file": "artifact/scripts/broker_stress.py",
+      "sha256": "8a7ddc746d9dc2d93916b27225de67d39dc39fdf4ff7ca503e8bd9557b60c49e"
+    },
+    {
+      "file": "artifact/scripts/run_campaigns.sh",
+      "sha256": "f09f8678b1e2e20c2614f7fc0c956d4fb965107551726b30b2d7a89b877fb38d"
+    },
+    {
+      "file": "artifact/scripts/run_offline.sh",
+      "sha256": "75efc3474a7beee5282ed084e080fc10973d821dc63ba069116cdf4df567c9f2"
+    },
+    {
+      "file": "artifact/scripts/sanitize_versions.py",
+      "sha256": "1ad5dc50a3d7216f5dedd04d3bb04216a4019c11943192806fa0bdf9d8c3077a"
+    },
+    {
+      "file": "artifact/scripts/smoke.py",
+      "sha256": "d9d928f8ec0414a59516f50849c84a95bb6bae5776b72eb17e13a15ad7ed8d6f"
+    },
+    {
+      "file": "artifact/security/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/security/control/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/security/control/ctl.py",
+      "sha256": "a39711c414f78f7a3f89c84ffd80e4976bcf558dd3326f1e8ed904f498a78253"
+    },
+    {
+      "file": "artifact/security/control/registry.py",
+      "sha256": "39cb8f526ca8485813368adec1823fc683d480a40a7dca6621342fcd2318619a"
+    },
+    {
+      "file": "artifact/security/idp.py",
+      "sha256": "b9f824b0ff908a50cfebf69b32b7cef9f84dbc1d106a3c7fd92d0aea83377114"
+    },
+    {
+      "file": "artifact/security/nep.py",
+      "sha256": "db216347d7f9289a91b53b27662581102e0a074b6b767e5372a5a11eeb3fd19d"
+    },
+    {
+      "file": "artifact/security/pdp.py",
+      "sha256": "ebb4a105ea44faa62fdb00d013ac1e2b2ba9e9597d6b5b3ce1c1bda4e09fbbd0"
+    },
+    {
+      "file": "artifact/security/pep.py",
+      "sha256": "df560e35043929ac535303f0db367b0a4eca08bee481639b729a311a2e04a354"
+    },
+    {
+      "file": "artifact/security/service.py",
+      "sha256": "569c8b1ae76c3541b26be523b42993c499528e4a10f3e66870303f15dff71e5e"
+    },
+    {
+      "file": "artifact/security/tokens.py",
+      "sha256": "8443aa705376bebce07bbf001737055eb2e4a318603bd3245c745115775edf13"
+    },
+    {
+      "file": "artifact/security/trust.py",
+      "sha256": "9a2144a50bed289d038c9db79a6cacb02752f9561d48603f1e0ae86d969f7c66"
+    },
+    {
+      "file": "artifact/security/usage/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "artifact/security/usage/ptp.py",
+      "sha256": "6f84c50cb78a900f89c4496552a603679c47c358a73fab63b01eed34cd5f8e41"
+    },
+    {
+      "file": "artifact/tests/test_gate_bound.py",
+      "sha256": "fe5e86a0fe86526be0630778d247b98e179e36316c67577b631aecdd824cdd2c"
+    },
+    {
+      "file": "artifact/tests/test_security.py",
+      "sha256": "2814e4e993528c215275b64042d10246731c06e78117455ba9a111eff088136e"
+    },
+    {
+      "file": "artifact/tests/test_v2.py",
+      "sha256": "466ee44524faf7b20f750daa316996b4e82fa44fc10ca8d5872e7e6d48907494"
+    }
+  ]
+}

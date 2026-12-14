@@ -1,0 +1,28 @@
+{
+  "@context": "http://www.w3.org/ns/odrl.jsonld",
+  "uid": "policy:eroad:traffic-analytics-purpose",
+  "@type": "Agreement",
+  "comment": "Usage policy governing a consumer's subscription to traffic-flow context. Limits the declared purpose (T8) and treats silence as a violation (T11). Carries no rate bound, so that a purpose breach is the only thing that can trigger enforcement and the reaction time measures exactly that.",
+  "remedy": "revokeSubscription",
+  "permission": [
+    {
+      "target": "TrafficFlowObserved",
+      "assignee": "consumer-analytics",
+      "action": "use",
+      "constraint": [
+        {
+          "leftOperand": "purpose",
+          "operator": "eq",
+          "rightOperand": "trafficAnalytics",
+          "comment": "Purpose limitation: the data is released for traffic analytics only."
+        },
+        {
+          "leftOperand": "event",
+          "operator": "lteq",
+          "rightOperand": 15,
+          "comment": "Liveness: more than 15s without a trace is itself a violation."
+        }
+      ]
+    }
+  ]
+}

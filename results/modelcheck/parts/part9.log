@@ -1,0 +1,3 @@
+broker only, reconciliation read then applied later [failures]              states=    33484 safety=OK L1=OK (5.68s)
+broker only, reconciliation read then applied later [crash]                 states=    21050 safety=OK L1=OK (3.6s)
+broker only, reconciliation read then applied later [insider + owner]       states=   165252 safety=OK L1=OK (32.29s)

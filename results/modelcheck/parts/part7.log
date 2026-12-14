@@ -1,0 +1,3 @@
+full, two subjects [failures]                                               states=   584063 safety=OK L1=OK (207.35s)
+full, two subjects [crash]                                                  states=   495352 safety=OK L1=OK (168.41s)
+full, two subjects [insider + owner]                                        states=  1207941 safety=OK L1=OK (447.82s)
